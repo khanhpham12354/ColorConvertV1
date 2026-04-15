@@ -1,0 +1,1 @@
+ffplay -f rawvideo -pixel_format rgb -video_size 1920x1080 test_frames/output_rgb888.rgb
